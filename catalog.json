@@ -243,5 +243,141 @@
     "start_s": 0,
     "end_s": 21.203,
     "audio_url": "./media/S415.wav"
+  },
+  {
+    "clip_id": "S551",
+    "source_url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/how-to-share-books-with-your-baby.aspx",
+    "start_s": 0,
+    "end_s": 19.624,
+    "title": "Bebeğimle kitap okumaya nasıl başlayabilirim?",
+    "transcript": "Bebeğinizle kısa ve sakin bir an seçin. Bir resimli kitabı birlikte açıp ilgisini çeken resmi gösterin ve ne gördüğünüzü söyleyin. Kitabı baştan sona bitirmeniz gerekmez. Bebeğiniz yüzünü çevirirse ara verebilir ve sonra kaldığınız yerden devam edebilirsiniz.",
+    "tags": [
+      "bebegime nasil kitap okurum",
+      "bebeğimle kitap okuma",
+      "bebeklere kitap okumak"
+    ],
+    "audio_url": "./media/S551.wav"
+  },
+  {
+    "clip_id": "S552",
+    "source_url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/how-to-share-books-with-your-baby.aspx",
+    "start_s": 0,
+    "end_s": 17.72,
+    "title": "Bebeğim sayfaları hızla çeviriyor. Okumaya nasıl devam edelim?",
+    "transcript": "Birlikte kitap okurken her sayfada durmak zorunda değilsiniz. Bebeğiniz sayfayı çevirmek istiyorsa bırakın; ilgisini çeken bir resimde durup bir iki sözcük söyleyin. Burada amaç hikâyeyi bitirmek değil, kitabı birlikte keşfetmek.",
+    "tags": [
+      "kitap sayfalarini hizli ceviriyor",
+      "bebeğim kitabı bitirmiyor"
+    ],
+    "audio_url": "./media/S552.wav"
+  },
+  {
+    "clip_id": "S553",
+    "source_url": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "start_s": 0,
+    "end_s": 18.943,
+    "title": "Kitap okurken çocuğumu sohbete nasıl katabilirim?",
+    "transcript": "Resimli bir sayfada durup, bu resimde ne oluyor, diye sorun. Cevap vermesi için biraz bekleyin. Söylediğine küçük bir ayrıntı ekleyin. Örneğin çocuk, köpek, derse, evet, köpek bahçede koşuyor, diyerek sohbeti sürdürebilirsiniz.",
+    "tags": [
+      "kitap okurken soru sormak",
+      "okurken çocuğu sohbete katmak"
+    ],
+    "audio_url": "./media/S553.wav"
+  },
+  {
+    "clip_id": "S554",
+    "source_url": "https://www.cdc.gov/parenting-toddlers/communication/child-led-play.html",
+    "start_s": 0,
+    "end_s": 16.977,
+    "title": "Birlikte oynarken oyunu çocuğuma nasıl bırakırım?",
+    "transcript": "Birlikte oyun için kısa bir zaman ayırın ve oyuncağı çocuğunuzun seçmesine izin verin. Kule yapmayı seçerse hemen yeni bir yöntem göstermeye çalışmayın. Önce ne yaptığını izleyin, sonra aynı oyuna onun temposunda katılın.",
+    "tags": [
+      "çocuk liderliğinde oyun",
+      "oyunu çocuğum seçsin",
+      "çocuğumla oyun nasıl oynarım"
+    ],
+    "audio_url": "./media/S554.wav"
+  },
+  {
+    "clip_id": "S555",
+    "source_url": "https://www.cdc.gov/parenting-toddlers/communication/praise.html",
+    "start_s": 0,
+    "end_s": 18.499,
+    "title": "Oyun sırasında çocuğumu nasıl övebilirim?",
+    "transcript": "Sadece aferin demek yerine, hoşunuza giden davranışı söyleyin. Örneğin, kırmızı parçayı arkadaşına vermen çok nazikti, diyebilirsiniz. Böylece çocuğunuz hangi davranışı fark ettiğinizi anlar. Küçük ve somut bir cümle yeterli.",
+    "tags": [
+      "oyunda övgü",
+      "çocuğumu nasıl överim",
+      "somut övgü"
+    ],
+    "audio_url": "./media/S555.wav"
+  },
+  {
+    "clip_id": "S556",
+    "source_url": "https://www.cdc.gov/parenting-toddlers/communication/praise.html",
+    "start_s": 0,
+    "end_s": 18.995,
+    "title": "Oyun sırasında çocuğumun yaptıklarını nasıl tarif edebilirim?",
+    "transcript": "Çocuğunuz oynarken gördüğünüzü kısa bir cümleyle söyleyin. Örneğin, mavi arabayı köprünün altından geçirdin, diyebilirsiniz. Peş peşe soru sormak yerine oyunun bir anını tarif edip biraz bekleyin. Çocuğunuz isterse sohbeti devam ettirebilir.",
+    "tags": [
+      "oyunu tarif etmek",
+      "oyun sırasında betimleme"
+    ],
+    "audio_url": "./media/S556.wav"
+  },
+  {
+    "clip_id": "S557",
+    "source_url": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "start_s": 0,
+    "end_s": 18.522,
+    "title": "Çocuğuma sayıları oyunla nasıl tanıtabilirim?",
+    "transcript": "Gün içinde gördüğünüz şeyleri birlikte sayın. Mesela masaya peçete koyarken bir, iki, üç diye sayabilir ya da oyuncakları kutuya tek tek koyabilirsiniz. Bir sınav gibi sormak yerine, saymayı birlikte yaptığınız kısa bir oyuna dönüştürün.",
+    "tags": [
+      "sayilari oyunla ogretmek",
+      "sayma oyunu",
+      "günlük sayma oyunu"
+    ],
+    "audio_url": "./media/S557.wav"
+  },
+  {
+    "clip_id": "S558",
+    "source_url": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "start_s": 0,
+    "end_s": 20.969,
+    "title": "Çocuğumun duygularını adlandırmasına nasıl yardımcı olurum?",
+    "transcript": "Çocuğunuz bir oyunu bırakmak istemediğinde hemen çözüm önermek yerine, oyunun bitmesine üzüldün galiba, diyebilirsiniz. Sonra onu dinleyin. Tahmininiz yanlışsa düzeltebilmesine alan bırakın. Böylece hissettiği şeyi kendi sözcükleriyle anlatması kolaylaşabilir.",
+    "tags": [
+      "duygulara isim vermek",
+      "çocuğun duygusunu adlandırmak"
+    ],
+    "audio_url": "./media/S558.wav"
+  },
+  {
+    "clip_id": "S559",
+    "source_url": "https://www.cdc.gov/parenting-toddlers/structure-rules/structure.html",
+    "start_s": 0,
+    "end_s": 19.71,
+    "title": "Çocuğumla akşam rutinini nasıl oluşturabilirim?",
+    "transcript": "Akşam için her gün kolayca tekrarlayabileceğiniz küçük bir sıra seçin. Örneğin, pijamaları giy, kitabı seç, sonra birlikte oku. Sırayı birkaç akşam aynı tutup çocuğunuza sırada ne olduğunu söyleyin. Ailenize uymayan bir adımı değiştirebilirsiniz.",
+    "tags": [
+      "akşam rutini",
+      "çocuk uyku rutini",
+      "akşam rutini nasıl kurulur"
+    ],
+    "audio_url": "./media/S559.wav"
+  },
+  {
+    "clip_id": "S560",
+    "source_url": "https://www.cdc.gov/parenting-toddlers/directions/good-directions.html",
+    "start_s": 0,
+    "end_s": 19.338,
+    "title": "Oyuncakları toplamasını nasıl daha anlaşılır isteyebilirim?",
+    "transcript": "Oyuncağını topla demek yerine, yerdeki arabayı kutuya koyar mısın, gibi tek bir anlaşılır adım söyleyin. Yapması için zaman verin. Arabayı kutuya koyduğunda, tam istediğim yere koydun, teşekkür ederim, diyerek hangi davranışı gördüğünüzü belirtin.",
+    "tags": [
+      "oyuncak toplama",
+      "oyuncaklari nasil toplatirim",
+      "tek adımlı yönerge"
+    ],
+    "audio_url": "./media/S560.wav"
   }
 ]

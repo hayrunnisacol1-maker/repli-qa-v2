@@ -12,7 +12,8 @@ const load = async path => {
 const [catalogue, groups] = await Promise.all([load('./catalog.json'), load('./questions.json')]);
 const isStatic = document.body.dataset.routing === 'local';
 const clips = new Map(catalogue.map(clip => [clip.clip_id, clip]));
-const total = groups.reduce((count, group) => count + group.questions.length, 0);
+const readyGroups = groups.map(group => ({ ...group, questions: group.questions.filter(({ id }) => id !== 'FALLBACK' && clips.has(id)) }));
+const total = readyGroups.reduce((count, group) => count + group.questions.length, 0);
 const search = find('#bank-search');
 let answerDoctor;
 
@@ -20,19 +21,19 @@ function renderQuestions() {
   const filter = search.value.trim().toLocaleLowerCase('tr-TR');
   samples.replaceChildren(new Option('Soru seç', ''));
   let visible = 0;
-  for (const group of groups) {
+  for (const group of readyGroups) {
     const matches = group.questions.filter(({ text }) => text.toLocaleLowerCase('tr-TR').includes(filter));
     if (!matches.length) continue;
     const options = document.createElement('optgroup');
     options.label = group.title;
-    for (const { id, text } of matches) {
-      options.append(new Option(clips.has(id) ? text : text + ' · hazır klip bekliyor', text));
+    for (const { text } of matches) {
+      options.append(new Option(text, text));
     }
     samples.append(options);
     visible += matches.length;
   }
   find('#bank-count').textContent = total
-    ? visible + ' / ' + total + ' soru'
+    ? visible + ' / ' + total + ' sesli cevabı hazır soru'
     : 'Soru rehberi yüklenemedi.';
 }
 search.addEventListener('input', renderQuestions);

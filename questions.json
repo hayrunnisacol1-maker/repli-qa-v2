@@ -2253,5 +2253,60 @@
         "text": "Çocuğumun bir beceride zorlandığını fark ettiğimde aile hekimiyle görüşmeye nasıl hazırlanayım?"
       }
     ]
+  },
+  {
+    "title": "Birlikte kitap okuma",
+    "questions": [
+      {
+        "id": "S551",
+        "text": "Bebeğimle kitap okumaya nasıl başlayabilirim?"
+      },
+      {
+        "id": "S552",
+        "text": "Bebeğim sayfaları hızla çeviriyor. Okumaya nasıl devam edelim?"
+      },
+      {
+        "id": "S553",
+        "text": "Kitap okurken çocuğumu sohbete nasıl katabilirim?"
+      }
+    ]
+  },
+  {
+    "title": "Oyun ve iletişim",
+    "questions": [
+      {
+        "id": "S554",
+        "text": "Birlikte oynarken oyunu çocuğuma nasıl bırakırım?"
+      },
+      {
+        "id": "S555",
+        "text": "Oyun sırasında çocuğumu nasıl övebilirim?"
+      },
+      {
+        "id": "S556",
+        "text": "Oyun sırasında çocuğumun yaptıklarını nasıl tarif edebilirim?"
+      },
+      {
+        "id": "S557",
+        "text": "Çocuğuma sayıları oyunla nasıl tanıtabilirim?"
+      },
+      {
+        "id": "S558",
+        "text": "Çocuğumun duygularını adlandırmasına nasıl yardımcı olurum?"
+      }
+    ]
+  },
+  {
+    "title": "Günlük rutinler",
+    "questions": [
+      {
+        "id": "S559",
+        "text": "Çocuğumla akşam rutinini nasıl oluşturabilirim?"
+      },
+      {
+        "id": "S560",
+        "text": "Oyuncakları toplamasını nasıl daha anlaşılır isteyebilirim?"
+      }
+    ]
   }
 ]
