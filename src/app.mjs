@@ -9,7 +9,7 @@ const load = async path => {
   const response = await fetch(path).catch(() => null);
   return response?.ok ? response.json().catch(() => []) : [];
 };
-const [catalogue, groups] = await Promise.all([load('./catalog.json'), load('./questions.json')]);
+const [catalogue, groups] = await Promise.all([load('./catalog.json?v=matching-voice'), load('./questions.json')]);
 const isStatic = document.body.dataset.routing === 'local';
 const clips = new Map(catalogue.map(clip => [clip.clip_id, clip]));
 const readyGroups = groups.map(group => ({ ...group, questions: group.questions.filter(({ id }) => id !== 'FALLBACK' && clips.has(id)) }));
